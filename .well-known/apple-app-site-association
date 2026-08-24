@@ -1,0 +1,13 @@
+{
+  "applinks": {
+    "details": [
+      {
+        "appIDs": ["67AYPRFZH8.br.com.canario.ch3.app"],
+        "components": [
+          { "/": "/item", "comment": "A shared DataDrobe garment" },
+          { "/": "/item/*", "comment": "A shared DataDrobe garment" }
+        ]
+      }
+    ]
+  }
+}
